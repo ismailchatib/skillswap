@@ -1,0 +1,19 @@
+<h2>reviews</h2>
+
+<input [(ngModel)]="jobId" placeholder="job id">
+<input [(ngModel)]="target_id" placeholder="user id">
+<input [(ngModel)]="rating" placeholder="rating">
+<input [(ngModel)]="comment" placeholder="comment">
+
+<button (click)="create()">create</button>
+
+<hr>
+
+<input [(ngModel)]="userId" placeholder="user id">
+<button (click)="load()">load</button>
+
+<div *ngFor="let r of reviews">
+
+  {{r.rating}} - {{r.comment}}
+
+</div>

@@ -1,0 +1,11 @@
+<h2>My bids</h2>
+
+<div *ngFor="let b of bids">
+
+  <p>{{b.id}} - {{b.price}} - {{b.status}}</p>
+
+  <button (click)="delete(b.id)">
+    delete
+  </button>
+
+</div>

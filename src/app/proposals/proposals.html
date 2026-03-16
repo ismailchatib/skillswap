@@ -1,0 +1,23 @@
+<h2>Proposals</h2>
+
+<input [(ngModel)]="jobId" placeholder="job id">
+<button (click)="loadProposals()">load</button>
+
+<hr>
+
+<input [(ngModel)]="price" placeholder="price">
+<input [(ngModel)]="cover_letter" placeholder="message">
+
+<button (click)="submitProposal()">send</button>
+
+<hr>
+
+<div *ngFor="let p of proposals">
+
+  <p>{{p.id}} - {{p.price}} - {{p.status}}</p>
+
+  <button (click)="acceptProposal(p.id)">
+    accept
+  </button>
+
+</div>
